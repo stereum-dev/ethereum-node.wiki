@@ -69,6 +69,8 @@ The simplest way to test, is just to first look through the list to get a feel h
 
 # WELCOME PAGE
 
+![welcomeee](https://github.com/stereum-dev/ethereum-node/assets/82385103/8e67a75e-95ea-4d68-8a81-4f51c2ef03dd)
+
 ## OS Check
 
 | ID     | Category                                | Description                                                                          |
@@ -76,7 +78,7 @@ The simplest way to test, is just to first look through the list to get a feel h
 | WP-01  | OS Support Check with Supported OS      | Check response of the "Operating System" UI element on login with a supported OS      |
 | WP-02  | OS Support Check with Non-Supported OS  | Check response of the "Operating System" UI element on login with a non-supported OS  |
 
-# SERVER ACCESS MANAGEMENT
+## SERVER ACCESS MANAGEMENT
 
 | ID     | Category                | Description                                               |
 |--------|-------------------------|-----------------------------------------------------------|
@@ -89,7 +91,12 @@ The simplest way to test, is just to first look through the list to get a feel h
 | SAM-07 | SSH Key - Add an existing Key | Check response when adding an existing SSH Key         |
 | SAM-08 | SSH Key - Remove a SSH Key | Check response when deleting an existing SSH Key        |
 
+<br>
+<br>
+
 # One Click Installation
+
+![image42424](https://github.com/stereum-dev/ethereum-node/assets/82385103/1cc9b4f0-6d4c-4102-9814-af35c92f9457)
 
 ## General
 
@@ -159,10 +166,12 @@ The simplest way to test, is just to first look through the list to get a feel h
 | OCI-MEV-01 | Add a MEV Boost Relay       | Check response on adding a new MEV Boost Relay       |
 | OCI-MEV-02 | Remove a MEV Boost Relay    | Check response on removing an added MEV Boost Relay  |
 
-
+<br>
 <br>
 
 # Custom Installation
+
+![33232](https://github.com/stereum-dev/ethereum-node/assets/82385103/2753f8e9-a29f-416b-b1fa-559c15c9ede7)
 
 ## General
 | ID       | Test Name                         | Description                                                                     |

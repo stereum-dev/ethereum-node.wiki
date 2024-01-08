@@ -14,7 +14,13 @@ The simplest way to test, is just to first look through the list to get a feel h
 | LS-03 | Language Selection Persistence | Check language selection persistence when opening / closing Stereum |
 | LS-04 | Change Language Selection | Check response when changing language in Stereum     |
 
+<br>
+<br>
+
 # LOGIN PAGE
+
+![login oage](https://github.com/stereum-dev/ethereum-node/assets/82385103/928ec330-2738-4d8d-8f85-6188b753f563)
+
 
 ## General
 
@@ -57,6 +63,9 @@ The simplest way to test, is just to first look through the list to get a feel h
 | L-SSH+PW-02    | SSH Key Login with Passphrase (valid) into Existing node | Check response on logging into an existing Node using a valid SSH Key with a password     |
 | L-SSH+PW-03    | SSH Key Login with Passphrase (invalid)    | Check response on logging in using an invalid SSH Key with a password                        |
 | L-SSH+PW-04    | SSH Key Login with Passphrase (empty)      | Check response on logging in with no SSH Key selected with a password                        |
+
+<br>
+<br>
 
 # WELCOME PAGE
 
@@ -222,8 +231,12 @@ The simplest way to test, is just to first look through the list to get a feel h
 | CON-I-02    | Import an invalid Node Config     | Check response on importing an invalid Node Config            |
 
 <br>
+<br>
 
 # Node Page
+
+![image12](https://github.com/stereum-dev/ethereum-node/assets/82385103/ce32fbff-87de-43dc-a49a-7c93c6d1dd33)
+
 
 ## Client / Service Commands
 | ID           | Test Name                                  | Description                                                      |
@@ -273,8 +286,12 @@ The simplest way to test, is just to first look through the list to get a feel h
 | NP-TUT-04 | Guided Tutorial - RPC Connection |  Check response when accessing the integrated "RPC Connection" tutorial in the Tutorial Section |
 
 <br>
+<br>
 
 # Edit Node Page
+
+![image123](https://github.com/stereum-dev/ethereum-node/assets/82385103/fd71203d-37d8-4620-b80c-a2021ec47fad)
+
 
 ## Modify Client Connections
 | ID           | Test Name                                  | Description                                                      |
@@ -309,9 +326,13 @@ The simplest way to test, is just to first look through the list to get a feel h
 | ENP - NK - 02 | Log Dump Button before Nuking Node |  Check response of the dump logs before nuking the Node |
 
 <br>
+<br>
 
 
 # Misc.
+
+![image12345678901](https://github.com/stereum-dev/ethereum-node/assets/82385103/f3465dd6-600e-408e-8ff9-de7c94ca1b4e)
+
 
 ## Modals
 | ID           | Test Name                                  | Description                                                      |
@@ -325,9 +346,11 @@ The simplest way to test, is just to first look through the list to get a feel h
 | MISC-MD-07   | MEV Boost Modal - Adding / Removing Relays |  Check response when modifying the used relays in the MEV Boost Modal |
 
 <br>
-
+<br>
 
 # Control Page
+
+![image1234](https://github.com/stereum-dev/ethereum-node/assets/82385103/5eec0698-9c15-417d-b654-d3f2bc1a038f)
 
 ## Left Client Menu
 
@@ -361,6 +384,9 @@ The simplest way to test, is just to first look through the list to get a feel h
 <br>
 
 # Staking Page
+
+![image12345](https://github.com/stereum-dev/ethereum-node/assets/82385103/41834665-0859-4479-9eb3-9d895dc1b1ec)
+
 
 ## Validator Key Import
 
@@ -445,6 +471,8 @@ The simplest way to test, is just to first look through the list to get a feel h
 
 # "Help" - Modal
 
+![image123456](https://github.com/stereum-dev/ethereum-node/assets/82385103/876250d8-e694-4478-8fe1-7eda0374b09e)
+
 | ID     | Test Name                    | Description                                                          |
 |--------|------------------------------|----------------------------------------------------------------------|
 | HELP-01| Help - Discord               | Check response of the Help modal "Discord" button                    |
@@ -456,6 +484,8 @@ The simplest way to test, is just to first look through the list to get a feel h
 
 # "Notification Channel" Modal
 
+![image1234567](https://github.com/stereum-dev/ethereum-node/assets/82385103/97c2f418-d55c-474e-b884-d97f7209f32a)
+
 | ID         | Test Name                           | Description                                                   |
 |------------|-------------------------------------|---------------------------------------------------------------|
 | NOTI-01 | Stereum Node Monitor (Mobile App) QR Code Generation | Check response of the QR Code generation of the Stereum Node Monitor modal |
@@ -465,6 +495,8 @@ The simplest way to test, is just to first look through the list to get a feel h
 <br>
 
 # Update Panel
+
+![image12345678](https://github.com/stereum-dev/ethereum-node/assets/82385103/4e6492ae-fa7a-41da-a930-1cb1e3845a3e)
 
 | ID       | Test Name                    | Description                                               |
 |----------|------------------------------|-----------------------------------------------------------|
@@ -482,6 +514,8 @@ The simplest way to test, is just to first look through the list to get a feel h
 
 # Stereum Settings
 
+![image123456789](https://github.com/stereum-dev/ethereum-node/assets/82385103/b59e3d4d-485a-469e-99b2-1862ee3fc5b0)
+
 | ID          | Test Name                        | Description                                          |
 |-------------|----------------------------------|------------------------------------------------------|
 | STE-SET-01  | Language Selection               | Check response when changing the language in the Stereum Settings |
@@ -491,6 +525,8 @@ The simplest way to test, is just to first look through the list to get a feel h
 <br>
 
 # Log Out
+
+![image1234567890](https://github.com/stereum-dev/ethereum-node/assets/82385103/8cc92ff0-82ab-4827-b9e0-895b0f063345)
 
 | ID     | Test Name           | Description                                            |
 |--------|---------------------|--------------------------------------------------------|

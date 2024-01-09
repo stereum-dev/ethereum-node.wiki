@@ -108,7 +108,6 @@ The simplest way to test, is just to first look through the list to get a feel h
 | SAM-06 | SSH Key - Create New Key | Check response when creating a new SSH Key    |
 | SAM-07 | SSH Key - Add an existing Key | Check response when adding an existing SSH Key |
 | SAM-08 | SSH Key - Remove a SSH Key    | Check response when deleting an existing SSH Key |
-You can copy and paste these tables into your Markdown document.
 
 <br>
 <br>

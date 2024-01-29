@@ -1,5 +1,3 @@
-# Release Management
-
 ## Creating a new Draft Release
 The recommended way of creating a new Draft Release is with git. A commit Message with the tag [DRAFT] in the commit message will result in the following:
 
@@ -49,11 +47,3 @@ As soon as the Release is published the upload after a build will break because 
 git commit -m "New empty draft Release [NOCI][DRAFT]"
 git push
 ```
-
-3. Finally make sure to update the updates.json file in the hosted repo with the latest commit from the release:
-
-![grafik](https://github.com/stereum-dev/ethereum-node/assets/107847185/991ab3c4-0e36-476d-be64-3d6ad22ef19e)
-
-
-
-

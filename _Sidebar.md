@@ -4,9 +4,11 @@
 
 ### Technical Architecture
 - [Overview](https://github.com/stereum-dev/ethereum-node/wiki/Technical-Architecture-(Overview))
+  - [Launcher](Technical-Architecture-(Overview)#launcher)
   - [Ansible Roles](https://github.com/stereum-dev/ethereum-node/wiki/Stereum-Ansible-Roles)
   - [SSH](https://github.com/stereum-dev/ethereum-node/wiki/SSH) 
   - [Unattended Updates](https://github.com/stereum-dev/ethereum-node/wiki/Unattended-Updates)
+- [Security](https://github.com/stereum-dev/ethereum-node/wiki/Security)
 - [Release Management](https://github.com/stereum-dev/ethereum-node/wiki/Release-Management)
 ***
 

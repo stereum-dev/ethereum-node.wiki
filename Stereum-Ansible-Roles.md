@@ -14,6 +14,7 @@ Launcher also uses ansible roles for complex tasks.
 #### `configure-firewall`
 Installs necessary OS packages for the firewall (ufw) and fail2ban. Also sets firewall to `incoming: deny` except `sshd` ports.
 
+
 #### `configure-updates` (not used right now)
 Adds script for [unattended updates](https://github.com/stereum-dev/ethereum-node/wiki/Unattended-Updates) to root's crontab.
 
@@ -29,10 +30,11 @@ Start/stop/restart service as well as provision necessary data for the service a
 #### `setup`
 Prepares the OS to support a Stereum Ethereum Node.
 - OS updates
-- Stereum OS user
 - Docker installation
 - Minimal Stereum configuration
 - `timesyncd` installation
+- ansible installation
+
 - `zip` for CentOS (deprecated when role `fastsync` is removed)
 
 #### `ssv-key-generator`

@@ -3,7 +3,7 @@ _Reference_
  Staking Page  | ![image](https://user-images.githubusercontent.com/82385103/213937915-ee78d1e8-835b-47be-997e-3f32a5709189.png) |  Node Page  | ![image](https://user-images.githubusercontent.com/82385103/213937943-d4ec5a39-535f-4aed-8a6c-64333ff708fc.png)
 --- | --- | --- | --- 
 
-## Alerts 
+## Color Code
 <br>
 
 🟡 YELLOW | for things to keep in mind / reminders / security notes
@@ -11,11 +11,6 @@ _Reference_
 🟠 ORANGE | for things to take care of immediately preferable / or in the near future
 
 🔴 RED | Alert / something about the node is probably not working because of this or in connection with it.
-
-<br>
-
-## Notifications
-<br>
 
 🟢 GREEN | Positive Notifications 
 

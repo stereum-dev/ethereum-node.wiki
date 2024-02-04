@@ -20,7 +20,7 @@
 ***
 
 ### In-Application Overview
-- [Plug-In Settings](https://github.com/stereum-dev/ethereum-node/wiki/Plug-In-Settings)
+- [Client / Service Settings](https://github.com/stereum-dev/ethereum-node/wiki/Service-Settings)
 - [Alerts & Notifications](https://github.com/stereum-dev/ethereum-node/wiki/Alerts-&-Notifications)
 
 ***

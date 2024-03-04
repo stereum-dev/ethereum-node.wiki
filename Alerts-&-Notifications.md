@@ -1,7 +1,3 @@
-_Reference_
-
- Staking Page  | ![image](https://user-images.githubusercontent.com/82385103/213937915-ee78d1e8-835b-47be-997e-3f32a5709189.png) |  Node Page  | ![image](https://user-images.githubusercontent.com/82385103/213937943-d4ec5a39-535f-4aed-8a6c-64333ff708fc.png)
---- | --- | --- | --- 
 
 ## Color Code
 <br>
@@ -22,9 +18,6 @@ _Reference_
 * Client/Service
 * Validator
 
-<br>
-
-----
 
 ## List of Current Alert Notification
 

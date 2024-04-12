@@ -1,6 +1,5 @@
 
-![GitHub_Social_Banner](https://github.com/stereum-dev/ethereum-node/assets/82385103/641c91df-c7f9-4f42-aef4-557cc4c5aec9)
-
+![home](https://github.com/stereum-dev/ethereum-node/assets/82385103/91bacf27-f9ff-486d-a02b-69676c082c0b)
 
 
 ### 🍄 Welcome to the Stereum 2.0 wiki! 🍄

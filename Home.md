@@ -1,5 +1,5 @@
 
-![home](https://github.com/stereum-dev/ethereum-node/assets/82385103/91bacf27-f9ff-486d-a02b-69676c082c0b)
+![Stereum Ethereum Node Setup](https://github.com/stereum-dev/ethereum-node/assets/82385103/91bacf27-f9ff-486d-a02b-69676c082c0bb)
 
 
 ### 🍄 Welcome to the Stereum 2.0 wiki! 🍄
